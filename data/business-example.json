@@ -1,0 +1,45 @@
+{
+  "_label": "SAMPLE \u2014 example shape only, not a real business",
+  "business_name": "SAMPLE Dental Studio",
+  "website": "https://example.com",
+  "industry": "SAMPLE dentistry",
+  "location_or_service_area": "SAMPLE City",
+  "offer": {
+    "name": "SAMPLE new-patient exam",
+    "price": "SAMPLE 49",
+    "terms": "SAMPLE terms",
+    "guarantee": ""
+  },
+  "audience": {
+    "who": "SAMPLE local families",
+    "problem": "SAMPLE overdue checkups",
+    "objections": [
+      "SAMPLE price",
+      "SAMPLE pain"
+    ]
+  },
+  "proof": {
+    "reviews": [
+      "SAMPLE review \u2014 replace with permitted real reviews"
+    ],
+    "results": [],
+    "credentials": []
+  },
+  "channels": {
+    "seo": "SAMPLE",
+    "google_ads": "",
+    "meta_ads": "",
+    "email": "",
+    "social": ""
+  },
+  "monthly_budget": "SAMPLE 1000",
+  "allowable_cost_per_lead_or_sale": "SAMPLE 60",
+  "tracking": {
+    "ga4": "SAMPLE yes",
+    "search_console": "SAMPLE yes",
+    "google_ads_conversions": "not checked",
+    "meta_pixel_capi": "not checked",
+    "crm": ""
+  },
+  "notes": "SAMPLE data. Replace every value with real facts before use."
+}
